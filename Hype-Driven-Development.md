@@ -1,3 +1,5 @@
+[Developers are strange creatures](https://youtu.be/N-lSE3DBerM)
+
 [The Silver Bullet Syndrome : Hadi Hariri](https://vimeo.com/181766947)
 
 Hype examples
